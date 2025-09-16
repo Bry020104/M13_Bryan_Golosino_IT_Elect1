@@ -1,14 +1,15 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import Messenger from './MidAct1/Messenger';
-import Comment from './MidAct1/Comment';
+import ColorChangeApp from './Activity5/ColorChangeApp';
+import CounterApp from './Activity5/CounterApp';
 
 export default function App() {
   return (
     <View style={styles.container}>
 
-  <Messenger/>
-  <Comment/>
+    <CounterApp/>
+    <ColorChangeApp/>
+ 
 
       <StatusBar style="auto" />
     </View>
